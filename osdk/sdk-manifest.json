@@ -1,0 +1,86 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-isco-141-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiIsco1412",
+  "ontologySha256": "a36037494246be2f81440731061902583ee398b28fa09ab7cd3e297e3b3a54da",
+  "ontologyMetadataSha256": "71336902e5ed9517dde8ce7a68030e4b91b3f4954b2b5fbaa965ab5f6e1c9c29",
+  "sdkTreeSha256": "6b92cf8e178b3cf4cb099a952e824a34a2f5b1effceba0d789220c0be1347b75",
+  "fileCount": 19,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "edbfb405174a4d8ea95c53a134828ba646af61bbd96ec52d82b8f941c94cb36d"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "0e52f7e9fba7a7ce106ce6cd8f39703a40153e9b41791e8e532562212ff0f317"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "5f18fb0a1fb22a9fc51f67cb05971d98cd5109874d130d3e8619fdb42b9cd5cc"
+    },
+    {
+      "path": "sdk/ontology/actions/approveSafetyCriticalAction.ts",
+      "sha256": "6b412864c022882dc1fb15f3ce3713b26b8a78ad6ec6c01f80a1a1ee961d0448"
+    },
+    {
+      "path": "sdk/ontology/actions/deactivateRestaurantPractice.ts",
+      "sha256": "eb83c5ac805acd83f397cfbdcd48c54e625d769a0a6bb1d7b14d7e67f50444d6"
+    },
+    {
+      "path": "sdk/ontology/actions/initiateWalkthroughInspection.ts",
+      "sha256": "d30d90c8d76de034fff981ee9e2d3b2ae1318e7235ab2d36378084a767ef6a3a"
+    },
+    {
+      "path": "sdk/ontology/actions/onboardStaffMember.ts",
+      "sha256": "0ea25abb96754d772795c94c3ab8e70ff0cd5a1f977afbae814ad9a9caea15da"
+    },
+    {
+      "path": "sdk/ontology/actions/sealAuditLedgerEntry.ts",
+      "sha256": "3368024878420e049c362431b8c73bf90a7198a7257c5464d989884cca0045de"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "7c9d0b97bfc16e41fea30c7495dacc5faeb5fb634439a8f2b0a72736e207d6ca"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "498d3322f29402c103c5496a8e6619966cce94bfb5338d74444b350a445da222"
+    },
+    {
+      "path": "sdk/ontology/objects/AuditLedgerEntry.ts",
+      "sha256": "4ad91cf1439f3a85a93ea1fd067718c046c347b55a6cd1debf846397fe8103da"
+    },
+    {
+      "path": "sdk/ontology/objects/FoodSafetyChecklist.ts",
+      "sha256": "3f155b1443ec08406201e2c2878dfc9bb336cc0422113ed81c6d4fca7f4bffdb"
+    },
+    {
+      "path": "sdk/ontology/objects/GovernorGate.ts",
+      "sha256": "1b71534b5e5f8b9d77d3683d2447995f81f02581556a307dc9c41bae750faa3e"
+    },
+    {
+      "path": "sdk/ontology/objects/KitchenWalkthroughRobot.ts",
+      "sha256": "6972430da1b58d0eb749d808dd0097f316a79c7f503a12a4cf110b1f7c832879"
+    },
+    {
+      "path": "sdk/ontology/objects/RestaurantPractice.ts",
+      "sha256": "b514c55f74d271b8bb74742e737cad6b023b8a6656f062e07bbb990ed46ab5f8"
+    },
+    {
+      "path": "sdk/ontology/objects/StaffingRecord.ts",
+      "sha256": "7f3de8a6c2c9f392198e654e5a7a10fb154368fb7416116a236e07ac7f6383ca"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
