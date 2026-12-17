@@ -1,7 +1,7 @@
 import type { PropertyDef as $PropertyDef } from '@osdk/client';
 import { $osdkMetadata } from '../../OntologyMetadata.js';
 import type { $ExpectedClientVersion } from '../../OntologyMetadata.js';
-import type { RestaurantPractice } from './RestaurantPractice.js';
+import type { Isco1412ConceptNode } from './Isco1412ConceptNode.js';
 import type {
   PropertyKeys as $PropertyKeys,
   ObjectTypeDefinition as $ObjectTypeDefinition,
@@ -15,32 +15,52 @@ import type {
   SingleLinkAccessor as $SingleLinkAccessor,
 } from '@osdk/client';
 
-export namespace StaffingRecord {
+export namespace Isco1412CrosswalkEdge {
   export type PropertyKeys =
+    | 'canonicalTargetId'
+    | 'conceptNodeId'
     | 'createdAt'
+    | 'crosswalkEdgeId'
     | 'egressPermitted'
     | 'executionMode'
     | 'governanceStatus'
-    | 'hireDate'
-    | 'isOnDuty'
-    | 'practiceId'
-    | 'roleTitle'
-    | 'staffingId'
+    | 'mappingRelation'
+    | 'ontologyVerificationState'
+    | 'repositoryAnchorId'
+    | 'targetConceptCode'
+    | 'targetSchemeCode'
     | 'updatedAt'
-    | 'validationDigest'
-    | 'weeklyHours';
+    | 'validationDigest';
 
   export interface Links {
-    readonly employingPractice: $SingleLinkAccessor<RestaurantPractice>;
+    readonly sourceConcept: $SingleLinkAccessor<Isco1412ConceptNode>;
   }
 
   export interface Props {
     /**
      *   property status: active
      *
+     *   display name: 'CanonicalTargetId'
+     */
+    readonly canonicalTargetId: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'ConceptNodeId'
+     */
+    readonly conceptNodeId: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
      *   display name: 'CreatedAt'
      */
     readonly createdAt: $PropType['timestamp'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'CrosswalkEdgeId'
+     */
+    readonly crosswalkEdgeId: $PropType['string'];
     /**
      *   property status: active
      *
@@ -62,33 +82,33 @@ export namespace StaffingRecord {
     /**
      *   property status: active
      *
-     *   display name: 'HireDate'
+     *   display name: 'MappingRelation'
      */
-    readonly hireDate: $PropType['timestamp'] | undefined;
+    readonly mappingRelation: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'IsOnDuty'
+     *   display name: 'OntologyVerificationState'
      */
-    readonly isOnDuty: $PropType['boolean'] | undefined;
+    readonly ontologyVerificationState: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'PracticeId'
+     *   display name: 'RepositoryAnchorId'
      */
-    readonly practiceId: $PropType['string'] | undefined;
+    readonly repositoryAnchorId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'RoleTitle'
+     *   display name: 'TargetConceptCode'
      */
-    readonly roleTitle: $PropType['string'] | undefined;
+    readonly targetConceptCode: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'StaffingId'
+     *   display name: 'TargetSchemeCode'
      */
-    readonly staffingId: $PropType['string'];
+    readonly targetSchemeCode: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -101,44 +121,38 @@ export namespace StaffingRecord {
      *   display name: 'ValidationDigest'
      */
     readonly validationDigest: $PropType['string'] | undefined;
-    /**
-     *   property status: active
-     *
-     *   display name: 'WeeklyHours'
-     */
-    readonly weeklyHours: $PropType['integer'] | undefined;
   }
   export type StrictProps = Props;
 
-  export interface ObjectSet extends $ObjectSet<StaffingRecord, StaffingRecord.ObjectSet> {}
+  export interface ObjectSet extends $ObjectSet<Isco1412CrosswalkEdge, Isco1412CrosswalkEdge.ObjectSet> {}
 
   export type OsdkInstance<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof StaffingRecord.Props = keyof StaffingRecord.Props,
-  > = $Osdk.Instance<StaffingRecord, OPTIONS, K>;
+    K extends keyof Isco1412CrosswalkEdge.Props = keyof Isco1412CrosswalkEdge.Props,
+  > = $Osdk.Instance<Isco1412CrosswalkEdge, OPTIONS, K>;
 
   /** @deprecated use OsdkInstance */
   export type OsdkObject<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof StaffingRecord.Props = keyof StaffingRecord.Props,
+    K extends keyof Isco1412CrosswalkEdge.Props = keyof Isco1412CrosswalkEdge.Props,
   > = OsdkInstance<OPTIONS, K>;
 }
 
-export interface StaffingRecord extends $ObjectTypeDefinition {
+export interface Isco1412CrosswalkEdge extends $ObjectTypeDefinition {
   osdkMetadata: typeof $osdkMetadata;
   type: 'object';
-  apiName: 'StaffingRecord';
-  primaryKeyApiName: 'staffingId';
+  apiName: 'Isco1412CrosswalkEdge';
+  primaryKeyApiName: 'crosswalkEdgeId';
   primaryKeyType: 'string';
   __DefinitionMetadata?: {
-    objectSet: StaffingRecord.ObjectSet;
-    props: StaffingRecord.Props;
-    linksType: StaffingRecord.Links;
-    strictProps: StaffingRecord.StrictProps;
-    requiredProps: 'staffingId';
-    apiName: 'StaffingRecord';
-    description: 'Employment and scheduling record for personnel working at the restaurant practice.';
-    displayName: 'Staffing Record';
+    objectSet: Isco1412CrosswalkEdge.ObjectSet;
+    props: Isco1412CrosswalkEdge.Props;
+    linksType: Isco1412CrosswalkEdge.Links;
+    strictProps: Isco1412CrosswalkEdge.StrictProps;
+    requiredProps: 'crosswalkEdgeId';
+    apiName: 'Isco1412CrosswalkEdge';
+    description: 'Deterministic typed crosswalk link connecting ISCO-1412 concepts to external registries.';
+    displayName: 'ISCO-1412 Crosswalk Edge';
     icon: {
       type: 'blueprint';
       color: '#2D72D2';
@@ -146,24 +160,42 @@ export interface StaffingRecord extends $ObjectTypeDefinition {
     };
     implements: [];
     interfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     inverseInterfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     links: {
-      employingPractice: $ObjectMetadata.Link<RestaurantPractice, false>;
+      sourceConcept: $ObjectMetadata.Link<Isco1412ConceptNode, false>;
     };
     pluralDisplayName: '';
-    primaryKeyApiName: 'staffingId';
+    primaryKeyApiName: 'crosswalkEdgeId';
     primaryKeyType: 'string';
     properties: {
+      /**
+       *   property status: active
+       *
+       *   display name: 'CanonicalTargetId'
+       */
+      canonicalTargetId: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'ConceptNodeId'
+       */
+      conceptNodeId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
        *   display name: 'CreatedAt'
        */
       createdAt: $PropertyDef<'timestamp', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'CrosswalkEdgeId'
+       */
+      crosswalkEdgeId: $PropertyDef<'string', 'non-nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -185,33 +217,33 @@ export interface StaffingRecord extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'HireDate'
+       *   display name: 'MappingRelation'
        */
-      hireDate: $PropertyDef<'timestamp', 'nullable', 'single'>;
+      mappingRelation: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'IsOnDuty'
+       *   display name: 'OntologyVerificationState'
        */
-      isOnDuty: $PropertyDef<'boolean', 'nullable', 'single'>;
+      ontologyVerificationState: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'PracticeId'
+       *   display name: 'RepositoryAnchorId'
        */
-      practiceId: $PropertyDef<'string', 'nullable', 'single'>;
+      repositoryAnchorId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'RoleTitle'
+       *   display name: 'TargetConceptCode'
        */
-      roleTitle: $PropertyDef<'string', 'nullable', 'single'>;
+      targetConceptCode: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'StaffingId'
+       *   display name: 'TargetSchemeCode'
        */
-      staffingId: $PropertyDef<'string', 'non-nullable', 'single'>;
+      targetSchemeCode: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -224,28 +256,22 @@ export interface StaffingRecord extends $ObjectTypeDefinition {
        *   display name: 'ValidationDigest'
        */
       validationDigest: $PropertyDef<'string', 'nullable', 'single'>;
-      /**
-       *   property status: active
-       *
-       *   display name: 'WeeklyHours'
-       */
-      weeklyHours: $PropertyDef<'integer', 'nullable', 'single'>;
     };
-    rid: 'ri.StaffingRecord';
+    rid: 'ri.Isco1412CrosswalkEdge';
     status: 'ACTIVE';
-    titleProperty: 'staffingId';
+    titleProperty: 'crosswalkEdgeId';
     type: 'object';
     visibility: undefined;
   };
 }
 
-export const StaffingRecord = {
+export const Isco1412CrosswalkEdge = {
   type: 'object',
-  apiName: 'StaffingRecord',
+  apiName: 'Isco1412CrosswalkEdge',
   osdkMetadata: $osdkMetadata,
-  primaryKeyApiName: 'staffingId',
+  primaryKeyApiName: 'crosswalkEdgeId',
   primaryKeyType: 'string',
   internalDoNotUseMetadata: {
-    rid: 'ri.StaffingRecord',
+    rid: 'ri.Isco1412CrosswalkEdge',
   },
-} satisfies StaffingRecord & { internalDoNotUseMetadata: { rid: string } } as StaffingRecord;
+} satisfies Isco1412CrosswalkEdge & { internalDoNotUseMetadata: { rid: string } } as Isco1412CrosswalkEdge;
